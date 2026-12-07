@@ -92,12 +92,6 @@ Capturas tomadas en el celular con la app corriendo:
 
 Cada ronda sigue el ciclo del manual: primero la prueba falla en rojo porque el código todavía no existe, luego se escribe lo mínimo para que pase en verde y al final se ordena sin romper nada.
 
-### Ronda 1. Preparar el proyecto
-
-**Código:** `pubspec.yaml`
-
-Esta ronda no trae archivo de pruebas propio; se checa que todo siga en verde con `flutter test`.
-
 ### Ronda 2. El reloj y el ajolote
 
 **Código:** `lib/dominio/reloj.dart`, `lib/dominio/mascota.dart`
@@ -115,28 +109,6 @@ flutter test test/mascota_test.dart
 🟢 **Verde** (con el código de la ronda la prueba pasa)
 
 ![Fase 2 en verde](capturas/fases/fase_02_verde.png)
-
-### Ronda 3. Categorías, canales y mensajes con personalidad
-
-**Código:** `lib/dominio/categoria.dart`, `lib/dominio/mensajes.dart`
-
-Esta ronda no trae archivo de pruebas propio; se checa que todo siga en verde con `flutter test`.
-
-### Ronda 4. La política de buena educación
-
-**Código:** `lib/dominio/politica.dart`
-
-**Pruebas:** `test/politica_payload_test.dart`
-
-```bash
-flutter test test/politica_payload_test.dart
-```
-
-### Ronda 5. El payload: lo que viaja dentro
-
-**Código:** `lib/dominio/payload.dart`
-
-Esta ronda no trae archivo de pruebas propio; se checa que todo siga en verde con `flutter test`.
 
 ### Ronda 6. El planificador: del estado a la agenda de avisos
 
@@ -156,22 +128,6 @@ flutter test test/planificador_test.dart
 
 ![Fase 6 en verde](capturas/fases/fase_06_verde.png)
 
-### Ronda 7. El puerto: aislar el plugin para poder probar
-
-**Código:** `lib/dominio/puerto.dart`, `test/falsos.dart`
-
-Esta ronda no trae archivo de pruebas propio; se checa que todo siga en verde con `flutter test`.
-
-### Ronda 8. El permiso: pedir con inteligencia
-
-**Código:** `lib/dominio/almacen.dart`, `lib/dominio/gestor_permiso.dart`
-
-**Pruebas:** `test/permiso_test.dart`
-
-```bash
-flutter test test/permiso_test.dart
-```
-
 ### Ronda 9. El servicio: mantener todo sincronizado
 
 **Código:** `lib/dominio/servicio.dart`
@@ -189,26 +145,6 @@ flutter test test/servicio_test.dart
 🟢 **Verde** (con el código de la ronda la prueba pasa)
 
 ![Fase 9 en verde](capturas/fases/fase_09_verde.png)
-
-### Ronda 10. El adaptador real: hablar con el plugin
-
-**Código:** `lib/infra/puerto_real.dart`, `lib/infra/almacen_prefs.dart`
-
-Esta ronda no trae archivo de pruebas propio; se checa que todo siga en verde con `flutter test`.
-
-### Ronda 11. ViewModel, pantallas y arranque
-
-**Código:** `lib/presentacion/ajolote_vm.dart`, `lib/presentacion/dibujo_ajolote.dart`, `lib/presentacion/pantalla_ajolote.dart`, `lib/presentacion/pantalla_ajustes.dart`, `lib/app.dart`, `lib/main.dart`
-
-**Pruebas:** `test/vm_test.dart`, `test/pantalla_test.dart`
-
-```bash
-flutter test test/vm_test.dart
-```
-
-```bash
-flutter test test/pantalla_test.dart
-```
 
 ### Suite completa en verde
 
