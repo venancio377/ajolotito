@@ -82,9 +82,11 @@ El archivo queda en `build\app\outputs\flutter-apk\app-release.apk`. Lo pasas al
 
 ## Capturas de la app funcionando
 
-![App corriendo en el celular](capturas/app/pantalla_principal.png)
+Capturas tomadas en el celular con la app corriendo:
 
-_Captura pendiente: segunda pantalla o flujo principal_
+<img src="capturas/app/app_1.jpg" alt="Ajolotito muy hambriento" width="240">
+<img src="capturas/app/app_2.jpg" alt="Ajolotito después de comer" width="240">
+<img src="capturas/app/app_3.jpg" alt="Ajolotito lleno" width="240">
 
 ## Pruebas con TDD, ronda por ronda
 
@@ -213,6 +215,8 @@ flutter test test/pantalla_test.dart
 Al terminar todas las rondas corrí `flutter test` sobre el proyecto completo y pasaron todas las pruebas.
 
 ![Suite de pruebas completa en verde, con el nombre del autor](capturas/flutter_test_final.png)
+
+![Todas las pruebas en verde, corridas con --concurrency=1](capturas/fases/fase_final_verde.png)
 
 ## Nota
 
